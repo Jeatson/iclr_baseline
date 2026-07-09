@@ -1,0 +1,38 @@
+dataset/
+
+# Python/runtime noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local environments and secrets
+.env
+.env.*
+.venv/
+venv/
+
+# Experiment outputs and large model/data artifacts
+logs/
+runs/
+outputs/
+checkpoints/
+wandb/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
